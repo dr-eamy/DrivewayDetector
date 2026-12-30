@@ -1,5 +1,17 @@
 
-This directory is intended for project header files.
+The firmware expects a local `secrets.h` file in this directory. It is
+excluded from Git so Wi-Fi, Telegram, and MQTT credentials are not uploaded.
+
+From the project root, create your local file from the safe template:
+
+```powershell
+Copy-Item include/secrets.example.h include/secrets.h
+```
+
+Edit `include/secrets.h` with your own settings. Do not commit or share that
+file. The example contains placeholders only.
+
+This directory is also intended for project header files.
 
 A header file is a file containing C declarations and macro definitions
 to be shared between several project source files. You request the use of a
